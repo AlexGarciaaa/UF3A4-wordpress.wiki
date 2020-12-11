@@ -39,6 +39,7 @@ Ahora nos saldrá el bitnami y le tendremos que dar a siguiente
 ![](https://github.com/AlexGarciaaa/UF3A4-wordpress/blob/main/Captura%206.JPG)
 
 Paso 7
+
 Le tendremos que dar a que estamos seguro de instalarlo para poder instalar el Xammp en nuestro ordenador
 
 ![](https://github.com/AlexGarciaaa/UF3A4-wordpress/blob/main/Captura%207.JPG)
