@@ -66,13 +66,13 @@ Paso 11
 
 Tendremos que permitir el acceso de estas características de esta aplicación a Windows defender
 
-![](https://github.com/AlexGarciaaa/UF3A4-wordpress/blob/main/Captura%2011.JPG)
+![](https://github.com/AlexGarciaaa/UF3A4-wordpress/blob/main/Captura%2012.JPG)
 
 Paso 12
 
 Tendremos que permitir otra vez otras características de esta aplicación a Windows defender
 
-![](https://github.com/AlexGarciaaa/UF3A4-wordpress/blob/main/2020-10-08%2017-51-44.mkv)
+![](https://github.com/AlexGarciaaa/UF3A4-wordpress/blob/main/captura11.JPG)
 
 Paso 13
 
