@@ -143,9 +143,9 @@ Y como ultimo tendremos que incoar sesión en nuestra cuenta y ya estará instal
 #Glosario
 
 
-Backend de una aplicación:
+Backend de una aplicación: Es la parte de la aplicación que el usuario no puede ver al final 
 
-
+Front End: 
 
 
 
