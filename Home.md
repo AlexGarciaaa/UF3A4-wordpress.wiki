@@ -68,11 +68,11 @@ Tendremos que permitir el acceso de estas características de esta aplicación a
 
 ![](https://github.com/AlexGarciaaa/UF3A4-wordpress/blob/main/Captura%2011.JPG)
 
-Paso 11
+Paso 12
 
 Tendremos que permitir otra vez otras características de esta aplicación a Windows defender
 
-![](https://github.com/AlexGarciaaa/UF3A4-wordpress/blob/main/Captura%2012.JPG)
+![](https://github.com/AlexGarciaaa/UF3A4-wordpress/blob/main/2020-10-08%2017-51-44.mkv)
 
 Paso 13
 
@@ -137,6 +137,14 @@ Paso 5
 Y como ultimo tendremos que incoar sesión en nuestra cuenta y ya estará instalado WordPress
 
 ![](https://github.com/AlexGarciaaa/UF3A4-wordpress/blob/main/wordpress%205.JPG)
+
+
+
+#Glosario
+
+
+Backend de una aplicación:
+
 
 
 
