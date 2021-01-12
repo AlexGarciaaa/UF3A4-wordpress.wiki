@@ -1,6 +1,9 @@
 #                                               Documentación de instalación de WordPress en local
 
-Instalación de Xammp
+Instalación de Xampp
+
+Para empezar la instalación de este programa en nuestro dispositivo tendremos que ir a este enlace https://www.apachefriends.org/es/download.html
+
 
 Paso 1
 
