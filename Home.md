@@ -143,42 +143,42 @@ Y como ultimo tendremos que incoar sesión en nuestra cuenta y ya estará instal
 
 
 
-### Glosario
+## Glosario
 
 
-## Backend: de una aplicación: 
+### Backend: de una aplicación: 
 
 Es lo que se encarga de todos los procesos para que la web pueda funcionar. En wordpress se puede ver entrando en el siguiente enlace http://localhost/testsite/wp-admin/ cambiándolo por nuestro nombre.
 
-## Front End: 
+### Front End: 
 
 El Front End consiste en la coinversión de datos en una interfaz grafica para que el usuario pueda interactuar con la información de la pagina web.
 
-## Database
+### Database
 
 Una database es una base de datos y esto es un conjunto de datos que pertenece a un mismo contexto y almacenados sistemáticamente para su posterior uso.
 
-## HtDocs
+### HtDocs
 
 HtDocs es una carptea que será una de nuestras herramientas principales de trabajo se encuentra en el Direcotrio::  C:/xampp/htdocs.
 
-## PHP
+### PHP
 
 Es un lenguaje de codigo abierto que se utiliza para el desarrollo web y  para HTML.
 
-## phpMyAdmin
+### phpMyAdmin
 
 Es una herramienta escrita en PHP con la intención de manejar la administración de MySQL a través de paginas web.
 
-## Rol
+### Rol
 
 Un rol consiste en la función principal de un servidor en un servidor de pueden instalar varios roles según decida el administrador del sistema
 
-## Web Server
+### Web Server
 
 Es un programa que controla el HTTP para los archivos que forman las paginas Web, que son renviados por los clientes HTTP por sus clientes.
 
-## Widget
+### Widget
 
 Es una herramienta que permite añadir bloques de texto imágenes y mas contenido.
 
