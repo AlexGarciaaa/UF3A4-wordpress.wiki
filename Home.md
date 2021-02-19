@@ -143,7 +143,7 @@ Y como ultimo tendremos que incoar sesión en nuestra cuenta y ya estará instal
 
 
 
-Glosario
+## Glosario
 
 
 ## Backend: de una aplicación: 
