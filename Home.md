@@ -146,7 +146,7 @@ Y como ultimo tendremos que incoar sesión en nuestra cuenta y ya estará instal
 ## Glosario
 
 
-## Backend: de una aplicación: 
+### Backend: de una aplicación: 
 
 Es lo que se encarga de todos los procesos para que la web pueda funcionar. En wordpress se puede ver entrando en el siguiente enlace http://localhost/testsite/wp-admin/ cambiándolo por nuestro nombre.
 
