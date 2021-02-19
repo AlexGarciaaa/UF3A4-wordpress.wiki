@@ -152,6 +152,24 @@ Es lo que se encarga de todos los procesos para que la web pueda funcionar. En w
 
 ## Front End: 
 
+El Front End consiste en la coinversión de datos en una interfaz grafica para que el usuario pueda interactuar con la información de la pagina web.
+
+## Database
+
+Una database es una base de datos y esto es un conjunto de datos que pertenece a un mismo contexto y almacenados sistemáticamente para su posterior uso.
+
+## HtDocs
+
+HtDocs es una carptea que será una de nuestras herramientas principales de trabajo se encuentra en el Direcotrio::  C:/xampp/htdocs.
+
+## PHP
+
+Es un lenguaje de codigo abierto que se utiliza para el desarrollo web y  para HTML.
+
+## phpMyAdmin
+
+Es una herramienta escrita en PHP con la intención de manejar la administración de MySQL a través de paginas web.
+
 
 
 
