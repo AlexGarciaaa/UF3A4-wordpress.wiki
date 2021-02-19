@@ -170,10 +170,16 @@ Es un lenguaje de codigo abierto que se utiliza para el desarrollo web y  para H
 
 Es una herramienta escrita en PHP con la intención de manejar la administración de MySQL a través de paginas web.
 
+## Rol
 
+Un rol consiste en la función principal de un servidor en un servidor de pueden instalar varios roles según decida el administrador del sistema
 
+## Web Server
 
+Es un programa que controla el HTTP para los archivos que forman las paginas Web, que son renviados por los clientes HTTP por sus clientes.
 
+## Widget
 
+Es una herramienta que permite añadir bloques de texto imágenes y mas contenido.
 
 
