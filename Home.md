@@ -13,7 +13,7 @@
 - HTTP (certificado)
 
 
-## Versiones utilizadas en esta certificación
+## Versiones utilizadas en esta documentación 
 
 - Windows 10 Home 64 Bits
 
