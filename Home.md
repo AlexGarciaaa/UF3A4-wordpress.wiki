@@ -1,6 +1,49 @@
 #                                               Documentación de instalación de WordPress en local
 
-Instalación de Xampp
+
+## Requerimientos Necesarios
+
+- PHP v7.4 o superior
+
+- Servidor Apache
+
+- MySQL v5.6 o superior & MariaDB 10.1 o superior
+
+- HTTP (certificado)
+
+
+## Versiones utilizadas en esta certificacion
+
+- Windows 10 Home 64 Bits
+
+- Xampp 7.4.13
+
+- PHP 7.4.13 
+
+- Apache 2.4.46
+
+- MySQL 7.4
+
+## Lenguas Oficiales
+
+- Xampp
+
+Ingles
+
+Alemán
+
+- Wordpress
+
+Los idiomas principales
+
+
+
+
+
+
+
+
+## Instalación de Xampp
 
 Para empezar la instalación de este programa en nuestro dispositivo tendremos que ir a este enlace https://www.apachefriends.org/es/download.html
 
