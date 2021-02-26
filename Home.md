@@ -1,6 +1,7 @@
 #                                               Documentación de instalación de WordPress en local
 
 
+
 ## Requerimientos Necesarios
 
 - PHP v7.4 o superior
